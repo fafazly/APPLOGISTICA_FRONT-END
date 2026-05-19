@@ -1,0 +1,1 @@
+//  URLs da API, cores, textos fixos

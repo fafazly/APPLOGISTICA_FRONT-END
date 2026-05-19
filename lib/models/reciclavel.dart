@@ -1,0 +1,1 @@
+//modelo de dados, espelhando o back-end
